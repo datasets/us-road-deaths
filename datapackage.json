@@ -16,7 +16,7 @@
       "path": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2024/National/FARS2024NationalCSV.zip"
     },
     {
-      "title": "NHTSA, Traffic Safety Facts 2023: A Compilation of Motor Vehicle Traffic Crash Data, DOT HS 813 738, Table 2 (population and vehicle miles travelled, 1975-2023)",
+      "title": "NHTSA, Traffic Safety Facts 2023: A Compilation of Motor Vehicle Traffic Crash Data, DOT HS 813 738, Table 2 (population used for 1975-2019; vehicle miles travelled used for 1975-2023)",
       "path": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813738"
     },
     {
@@ -91,7 +91,7 @@
   "views": [
     {
       "name": "deaths-by-road-user-chart",
-      "title": "US road deaths by road user, 1975-2024",
+      "title": "US road deaths by road user, 1975-2024; 2024: Annual Report File, subject to revision",
       "resources": ["road-deaths-by-person-type"],
       "specType": "vega-lite",
       "spec": {
@@ -114,7 +114,7 @@
     },
     {
       "name": "death-rate-chart",
-      "title": "US road deaths per 100 million vehicle miles travelled, 1975-2024",
+      "title": "US road deaths per 100 million vehicle miles travelled, 1975-2024; 2024: Annual Report File, subject to revision",
       "resources": ["road-deaths-by-year"],
       "specType": "vega-lite",
       "spec": {

@@ -1,6 +1,6 @@
 # Fact check: us-road-deaths
 
-Claim (README "What stands out"): In 2024, 7,080 pedestrians were killed on US roads, 72% more than the 4,109 killed in 2009, the fewest in any year since 1975. Pedestrians were 18.0% of all road deaths in 2024, up from 12.1% in 2009 and the highest share in the 1975-2024 data. Deaths of everyone else rose 8%, from 29,774 to 32,174. 2024 is from the FARS Annual Report File.
+Claim (README "What stands out"): In 2024, 7,080 pedestrians were killed on US roads, 72% more than the 4,109 killed in 2009, the fewest in any year since 1975. Pedestrians were 18.0% of all road deaths in 2024, up from 12.1% in 2009 and the highest share in the 1975-2024 data. Deaths of everyone else rose 8%, from 29,774 to 32,174. 2024 figures are from NHTSA's Annual Report File and are subject to revision in the final file.
 
 Also in the README intro and PACK.md: 39,254 deaths in 2024 at 1.19 per 100 million vehicle miles (11.54 per 100,000 people); 44,525 and 3.35 in 1975; most deaths 51,093 (1979), fewest 32,479 (2011).
 
@@ -39,6 +39,6 @@ Independent checks against NHTSA's own figures (no FARS download needed):
 - `archive/nhtsa-overview-2024-dot-hs-813791.txt`: "Pedestrians 7,367 7,080" (2023, 2024), "41,025 in 2023 to 39,254 in 2024", rate 1.19 in 2024; "Sources: FARS 1975-2023 Final File, 2024 ARF".
 - `archive/nhtsa-fars-encyclopedia-trends.html` (also live at https://www-fars.nhtsa.dot.gov/Main/index.aspx): Pedestrians row, 2024 7,080 ... 2009 4,109; Total* 2024 39,254, 2009 33,883.
 - `archive/nhtsa-tsf-2023-annual-report-dot-hs-813738.txt`, Table 2: 1975 44,525, 3.35; 1979 51,093; 2011 32,479.
-- `node scripts/build.mjs` reruns every cross-check (totals against ACCIDENT FATALS and TSF Table 2; person types, denominators and rates against the Encyclopedia) and stops on a mismatch.
+- `node scripts/build.mjs` checks totals, person-type counts, denominators and rates against the archived sources. Selected person-type comparisons permit differences within configured tolerances: 2 for 1996 other_or_unknown, and 10 for drivers, passengers and motorcyclists in 2020-2024. Other count and rate comparisons require equality.
 
-Things to check: the licence reasoning (US-PD; no NHTSA licence page is script-readable, see archive/PROVENANCE.md); that 2009 really is the pedestrian minimum over 1975-2024 (the command checks all years; 1975-1993 are not in the Encyclopedia, so for those years the counts rest on the FARS files, whose totals match TSF Table 2); the 2020-2024 motorcyclist differences of 1-7 from the Encyclopedia, which do not touch pedestrians.
+Independent checks confirm that 2009 is the pedestrian-count minimum across 1975-2024. Traffic Safety Facts 2023 Table 4 also corroborates all pedestrian counts for 1975-2022. The documented 1996 and 2020-2024 classification differences were verified individually and do not affect pedestrian counts or national totals. The licence reasoning (US-PD; no NHTSA licence page is script-readable, see archive/PROVENANCE.md) is worth a second look.

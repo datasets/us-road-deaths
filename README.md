@@ -1,8 +1,8 @@
-How many people die on US roads, year by year from 1975 to 2024, and who they are: drivers, passengers, motorcyclists, pedestrians, cyclists. Counted from the National Highway Traffic Safety Administration's (NHTSA) Fatality Analysis Reporting System (FARS), the census of fatal crashes on US public roads, for the 50 states and DC, with deaths per 100 million vehicle miles travelled and per 100,000 people. In 2024, 39,254 people were killed, 1.19 per 100 million vehicle miles; in 1975 it was 44,525 and 3.35. The most deaths in a year were 51,093 in 1979, the fewest 32,479 in 2011.
+How many people die on US roads, year by year from 1975 to 2024, and who they are: drivers, passengers, motorcyclists, pedestrians, cyclists. Counted from the National Highway Traffic Safety Administration's (NHTSA) Fatality Analysis Reporting System (FARS), the census of fatal crashes on US public roads, for the 50 states and DC, with deaths per 100 million vehicle miles travelled and per 100,000 people. In 2024, 39,254 people were killed, 1.19 per 100 million vehicle miles; in 1975 it was 44,525 and 3.35. The most deaths in a year were 51,093 in 1979, the fewest 32,479 in 2011. 2024 figures are from NHTSA's Annual Report File and are subject to revision in the final file.
 
 ## What stands out
 
-In 2024, 7,080 pedestrians were killed on US roads, 72% more than the 4,109 killed in 2009, the fewest in any year since 1975. Pedestrians were 18.0% of all road deaths in 2024, up from 12.1% in 2009 and the highest share in the 1975-2024 data. Over the same years deaths of everyone else on the road rose 8%, from 29,774 to 32,174. (2024 figures are from NHTSA's Annual Report File and may be revised up slightly in the final file.)
+In 2024, 7,080 pedestrians were killed on US roads, 72% more than the 4,109 killed in 2009, the fewest in any year since 1975. Pedestrians were 18.0% of all road deaths in 2024, up from 12.1% in 2009 and the highest share in the 1975-2024 data. Over the same years deaths of everyone else on the road rose 8%, from 29,774 to 32,174. 2024 figures are from NHTSA's Annual Report File and are subject to revision in the final file.
 
 ## Data
 
@@ -39,9 +39,9 @@ These are the groups of NHTSA's FARS Encyclopedia (drivers, passengers and unkno
 
 - 2024 is from the Annual Report File, released in April 2026. The final file, expected about a year later, can add deaths: 2023 had 40,901 deaths in the earlier file used for Traffic Safety Facts 2023 (created September 2024) and 41,025 in the final file.
 - For 1994-2024 every count here equals NHTSA's FARS Encyclopedia, except a handful of motorcyclists in 2020-2024: from 2020 NHTSA uses a new vehicle classification, and the motorcycle body codes (80-89) used here differ from its motorcyclist counts by 1 to 7 a year (2021: 6,137 here, 6,144 in the Encyclopedia), with the difference in drivers or passengers. In 1996 two deaths of unknown person type are in `other_or_unknown`.
-- From 2022 NHTSA codes people on motorized bicycles as pedalcyclists rather than moped riders (motorcyclists), a small break in both series.
+- From 2022, NHTSA classifies people on motorized bicycles as pedalcyclists rather than motorcyclists when they are involved in a motor vehicle traffic crash. Crashes involving only motorized bicycles are no longer included in FARS. This changes both classification and coverage, so comparisons across 2022 require care.
 - 1975-1981 used a different person-type scheme: occupants of parked vehicles have no code of their own then, so `other_or_unknown` is not comparable before and after 1982.
-- VMT is FHWA's estimate, which FHWA revises from time to time. Population for 2020-2024 uses newer Census estimates than Traffic Safety Facts 2023 (for 2023, 336.8 million rather than 334.9 million), which is why the 2020-2023 per-person rates here (and in the FARS Encyclopedia) are slightly lower than in that report.
+- VMT is FHWA's estimate and may be revised. Population for 2020-2024 comes from the FARS Encyclopedia; its 2020-2023 estimates are newer than those in Traffic Safety Facts 2023. At two decimals, the per-person rates are lower than that report in 2020, 2022 and 2023, but unchanged in 2021 (13.02). The 2023 comparison also uses an updated death count: 41,025 here versus 40,901 in that report.
 - FARS counts only crashes involving a motor vehicle on a road open to the public, so crashes off public roads (for example in driveways or parking lots) are not included, and neither are deaths more than 30 days after the crash.
 
 ## Source and licence
@@ -49,7 +49,7 @@ These are the groups of NHTSA's FARS Encyclopedia (drivers, passengers and unkno
 US National Highway Traffic Safety Administration (NHTSA), retrieved 2026-11-29:
 
 - FARS national CSV files, one zip per year, 1975-2024: https://static.nhtsa.gov/nhtsa/downloads/FARS/2024/National/FARS2024NationalCSV.zip (same pattern for each year). Counts are FARS PERSON records with injury severity 4 (fatal injury); the per-year totals equal the sum of fatalities in the ACCIDENT file.
-- Vehicle miles travelled and population, 1975-2023: Traffic Safety Facts 2023, DOT HS 813 738 (August 2025), Table 2: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813738
+- Vehicle miles travelled for 1975-2023 and population for 1975-2019: Traffic Safety Facts 2023, DOT HS 813 738 (August 2025), Table 2: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813738
 - Vehicle miles travelled 2024 and the file versions (1975-2023 Final, 2024 Annual Report File): Overview of Motor Vehicle Traffic Crashes in 2024, DOT HS 813 791 (April 2026): https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813791
 - Population 2020-2024 and the cross-checks: FARS Encyclopedia, https://www-fars.nhtsa.dot.gov/Main/index.aspx
 - Codes: Fatality Analysis Reporting System Analytical User's Manual, 1975-2024, DOT HS 813 794 (April 2026): https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813794
