@@ -1,0 +1,428 @@
+Excerpts from: National Center for Statistics and Analysis, Fatality Analysis Reporting System Analytical User's Manual, 1975-2024, DOT HS 813 794, April 2026, https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813794 (sha256 in sources.json). Text layer from pdftotext -layout; line numbers refer to that text.
+
+=== File versions (lines 335-340) ===
+After the data file is created, quality checks are performed on the data. When these are
+completed, the electronic data are made available to the public. In a given crash year, FARS
+releases two versions of annual data files. The first set of files, known as the Annual Report File
+(ARF), is released following the crash year. The ARF is replaced about a year later with a final
+file, which contains additional cases or updates to cases that had become available after the ARF
+was released. The FARS data are also used to respond to requests from the international and
+
+=== Occupants vs non-occupants (lines 11310-11315) ===
+In the Person data file, motor vehicle occupants are PER_TYPE = 1, 2, 3, 9. Motor vehicle
+occupants have assigned vehicle numbers starting with 1. When PER_TYPE = 3, the occupied
+vehicle will be found in the PARKWORK data file. Non-motor vehicle occupants are
+PER_TYPE = 4, 5, 6, 7, 8, 10, 11, 12, 13, or 19. VEH_NO = 0 for non-motor vehicle occupants.
+
+
+
+=== V16 NCSA Body Type (lines 5130-5460) ===
+V16. NCSA Body Type
+
+Definition
+This data element identifies a classification of this vehicle based on its general body
+configuration, size, shape, doors, etc. as defined by NCSA.
+
+Additional Information
+This data element also appears in the Person data file and in the Parkwork data file as
+PBODYTYP.
+1975-1981: Within the yearly NHTSA report Fatal Accident Reporting System, the term "Light
+Trucks" includes Vans.
+The body type data do not track with the original documentation. For example, documentation
+states that BODY_TYP EQ 7 is for utility vehicles. However, when the data files are examined,
+one sees that BODY_TYP EQ 43 is the value that will provide the desired result. The data files
+have been modified to make the early years for this data element compatible with 1981.
+Utility vehicles are also part of the light truck category.
+BODY_TYP 40, large limousines, are not included as part of Passenger Cars or Passenger
+Vehicles.
+1982-1990: Within the yearly NHTSA report Fatal Accident Report System, the term “Light
+Truck” includes Vans. Utility vehicles are also part of the light-truck category.
+BODY_TYP 13, large limousines and BODY_TYP 14, three-wheel automobiles or automobile
+derivatives, are not included as part of Passenger Cars or Passenger Vehicles.
+A single-unit truck that tows another vehicle, or a bobtail by itself, is considered a combination
+truck.
+1991-Later: Within the yearly NHTSA publication Traffic Safety Facts, the term "Light Trucks"
+includes Vans.
+BODY_TYP 12, large limousines and BODY_TYP 13, three-wheel automobiles or automobile
+derivatives, are not included as part of Passenger Cars or Passenger Vehicles.
+When defining School Buses 1993 and later be sure to include the new body type 24 (van-based
+school bus). However, body type 24 is not part of Buses.
+When defining Transit Buses 1993 and later be sure to include the new body type 25 (van-based
+transit bus). However, body type 25 is not part of Buses.
+A single-unit truck that tows another vehicle, or a bobtail, is considered a combination truck.
+Prior to 2020 this data element’s name was "Body Type" and the Data Element ID was V11.
+
+SAS Name
+BODY_TYP
+
+                                                  133
+             Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                  The VEHICLE Data File
+
+
+Attribute Codes
+ 1975-1981
+ 1            Convertible
+ 2            2-Door Sedan HT/Coupe
+ 3            4-Door Sedan HT
+ 4            Hatchback
+ 5            Car-Pickup Body
+ 6            Station Wagon
+ 7            On/Off Road Vehicle – Jeep CJ-S, Bronco, Blazer, Scout, etc. (1975-1979)
+ 8            Other Auto
+ 9            Unknown Auto Type
+ 15           Motorcycle
+ 16           Moped
+ 17           Other Cycle
+ 18           Unknown Cycle
+ 25           School Bus
+ 26           Cross-County
+ 27           Transit Bus
+ 28           Other Bus
+ 29           Unknown Bus
+ 35           Snowmobile
+ 36           Farm Equipment
+ 37           Dune/Swamp Buggy
+ 38           Construction Equipment
+ 39           Ambulance/Hearse Type
+ 40           Large Limousine
+ 41           Camper/Motorhome
+ 42           Fire Truck
+ 43           On/Off-Road Vehicle – Jeep CJ-S, Bronco, Blazer, Scout, etc. (1980-1981)
+ 44           Other Special Vehicle
+ 45           Ambulance EMS
+ 50           Pickup
+ 51           Van
+ 52           Truck-Based Station Wagon
+ 53           Straight Truck, Low GVW
+ 54           Straight Truck, Medium GVW
+ 55           Straight Truck, High GVW
+ 56           Straight Truck, Unknown GVW
+ 57           Two-Unit Truck
+
+                                            134
+          Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                 The VEHICLE Data File
+
+
+ 1975-1981
+ 58           Multi-Unit Truck
+ 59           Truck-Tractor
+ 60           Unknown Type Truck
+ 99           Unknown
+
+
+ 1982-1990
+ 1            Convertible
+ 2            2-Door Sedan/Ht/Coupe
+ 3            3-Door/2-Door Hatchback
+ 4            4-Door Sedan/Ht
+ 5            5-Door/4-Door Hatchback
+ 6            Station Wagon
+ 7            Hatchback/Number of Doors Unknown
+ 8            Other Auto
+ 9            Unknown Auto Type
+ 10           Auto Pickup
+ 11           Auto Panel
+ 12           Short Utility/Not Truck-Based
+ 13           Large Limousine
+ 14           3-Wheel Vehicle Unknown Body Type
+ 20           Motorcycle
+ 21           Moped
+ 27           3-Wheel Motorcycle or Moped
+ 28           Other Cycle
+ 29           Unknown Cycle
+ 30           School Bus
+ 31           Cross-Country/Intercity
+ 32           Transit Bus
+ 38           Other Bus
+ 39           Unknown Bus
+ 40           Van
+ 41           Van Commercial Cutaway
+ 42           Van Motorhome
+ 48           Other Van Type
+ 49           Unknown Van Type
+ 50           Pickup
+ 51           Pickup W/Slide-in Camper
+ 52           Pickup-Based Motorhome
+
+                                           135
+          Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                  The VEHICLE Data File
+
+
+ 1982-1990
+ 53            Cab Chassis Based
+ 54            Truck-Based Panel
+ 55            Truck-Based Station Wagon
+ 56            Truck-Based Utility
+ 58            Other Light Conventional Truck
+ 59            Unknown Light Convent Truck
+ 67            Utility, Base Body Unknown
+ 69            Unknown Light Truck
+ 70            Straight Truck, Low GVW
+ 71            Straight Truck, Medium GVW
+ 72            Straight Truck, High GVW
+ 73            Medium/Heavy Truck Motorhome
+ 74            Truck/Tractor
+ 75            Unknown Medium Truck
+ 76            Unknown Heavy Truck
+ 77            Camper/Motorhome
+ 78            Single Unit Straight Truck GVW Unknown
+ 79            Unknown Truck Type
+ 80            Snowmobile
+ 81            Farm Equipment/Not Trucks
+ 82            ATV, Dune/Swamp Buggy
+ 83            Construction Equipment/Not Trucks
+ 88            Other
+ 89            Unknown Other Vehicle
+ 90            3-Wheel Vehicle Unknown Body Type
+ 99            Unknown Body Type
+
+
+ 1991-    2010-    2017     2018-    2020-
+ 2009     2016              2019     Later
+ 1        1        1        1        1         Convertible (Excludes Sunroof, T-Bar)
+ 2        2        2        2        2         2-Door Sedan/Hardtop/Coupe
+ 3        3        3        3        3         3-Door/2-Door Hatchback
+ 4        4        4        4        4         4-Door Sedan/Hardtop
+ 5        5        5        5        5         5-Door/4-Door Hatchback
+ 6        6        6        6        6         Station Wagon (Excluding Van- and Truck-
+                                               Based)
+ 7        7        7        7        7         Hatchback, Number of Doors Unknown
+ 8        --       --       --       --        Other Auto (1991-1993)
+
+                                             136
+           Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                  The VEHICLE Data File
+
+
+ 1991-    2010-    2017     2018-    2020-
+ 2009     2016              2019     Later
+ 8        8        8        8        8         Sedan/Hardtop, Number of Doors Unknown
+                                               (Since 1994)
+ 9        --       --       --       --        Unknown Auto Type (1991-1993)
+ 9        9        9        9        9         Other or Unknown Automobile Type (Since
+                                               1994)
+ 10       10       10       10       10        Auto-Based Pickup
+ 11       11       11       11       11        Auto-Based Panel (Cargo Station Wagon,
+                                               Auto-Based Ambulance or Hearse)
+ 12       12       12       12       12        Large Limousine (More Than Four Side
+                                               Doors or Stretch Chassis)
+ 13       13       13       13       13        Three-Wheel Automobile or Automobile
+                                               Derivative
+ 14       14       14       14       14        Compact Utility (ANSI D-16 Utility Vehicle
+                                               Categories “Small” and “Midsize”)
+ 15       15       15       15       15        Large Utility (ANSI D-16 Utility Vehicle
+                                               Categories “Full Size” and “Large”)
+ 16       16       16       16       16        Utility Station Wagon
+ --       17       17       17       17        3-Door Coupe
+ 19       19       19       19       19        Utility Unknown Body
+ 20       20       20       20       20        Minivan
+ 21       21       21       21       21        Large Van – Includes Van-Based Buses
+ 22       22       22       22       22        Step Van or Walk-in Van (GVWR ≤ 10,000
+                                               lbs)
+ 23       --       --       --       --        Van Motorhome (1991-2002)
+ 24       --       --       --       --        Van-Based School Bus (1993-2002)
+ 25       --       --       --       --        Van-Based Transit Bus (1993-2002)
+ 28       28       28       28       28        Other Van Type (Hi-Cube Van)
+ 29       29       29       29       29        Unknown Van Type
+ 30       30       --       --       --        Compact Pickup (GVWR, < 4,500 lbs)
+ 31       31       --       --       --        Standard Pickup (4,500 lbs <= GVWR <
+                                               10,000 lbs)
+ 32       32       32       --       --        Pickup With Slide-in Camper
+ 33       33       33       33       33        Convertible Pickup
+ --       --       34       34       34        Light Pickup
+ 39       39       39       39       39        Unknown (Pickup Style) Light Conventional
+                                               Truck Type
+ 40       40       40       40       40        Cab Chassis-Based (Includes Light Stake,
+                                               Light Dump, Light Tow, Rescue Vehicles)
+ 41       41       41       41       41        Truck-Based Panel
+
+                                             137
+           Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                  The VEHICLE Data File
+
+
+ 1991-    2010-    2017     2018-    2020-
+ 2009     2016              2019     Later
+ 42       42       42       42       --        Light Truck-Based Motor Home (Chassis
+                                               Mounted)
+ --       --       --       --       42        Light Vehicle-Based Motor Home (Chassis
+                                               Mounted)
+ 45       45       45       45       45        Other Light Conventional Truck Type
+                                               (Includes Stretched Suburban Limousine)
+ 48       48       --       --       --        Unknown Light-Truck Type (Not a Pickup,
+                                               1991-2012)
+ --       48       48       48       48        Unknown Light Truck Type (Since 2013)
+ 49       49       49       49       49        Unknown Light-Vehicle Type (Automobile,
+                                               Utility Vehicle, Van or Light Truck)
+ 50       50       50       50       50        School Bus
+ 51       51       51       51       51        Cross-Country/Intercity Bus (i.e., Greyhound)
+ 52       52       52       52       52        Transit Bus (City Bus)
+ --       55       55       55       55        Van-Based Bus (GVWR > 10,000 lbs) (Since
+                                               2011)
+ 58       58       58       58       58        Other Bus Type
+ 59       59       59       59       59        Unknown Bus Type
+ 60       60       60       60       60        Step Van (GVWR > 10,000 lbs)
+ 61       61       --       --       --        Single-Unit Straight Truck (10,000 lbs <
+                                               GVWR <= 19,500 lbs) (1991-2010)
+ --       61       61       61       61        Single-Unit Straight Truck or Cab-Chassis
+                                               (GVWR range 10,001 to 19,500 lbs) (Since
+                                               2011)
+ 62       62       --       --       --        Single-Unit Straight Truck (19,500 lbs <
+                                               GVWR <= 26,000 lbs) (1991-2010)
+ --       62       62       62       62        Single-Unit Straight Truck or Cab-Chassis
+                                               (GVWR range 19,501 to 26,000 lbs) (Since
+                                               2011)
+ 63       63       --       --       --        Single-Unit Straight Truck (GVWR > 26,000
+                                               lbs) (1991-2010)
+ --       63       63       63       63        Single-Unit Straight Truck or Cab-Chassis
+                                               (GVWR > 26,000 lbs) (Since 2011)
+ 64       --       --       --       --        Single-Unit Straight Truck
+ --       64       64       64       64        Single Unit Straight Truck or Cab-Chassis
+                                               (GVWR Unknown) (Since 2011)
+ 65       65       65       65       --        Medium/Heavy Truck-Based Motor Home
+ --       --       --       --       65        Medium/Heavy Vehicle-Based Motor Home
+ 66       66       66       66       66        Truck/Tractor (Cab Only, or With Any
+                                               Number of Trailing Units: Any Weight)
+
+                                             138
+           Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                  The VEHICLE Data File
+
+
+ 1991-    2010-    2017     2018-    2020-
+ 2009     2016              2019     Later
+ 67       67       67       67       67        Medium/Heavy Pickup (GVWR > 10,000 lbs)
+                                               (Since 2001)
+ --       68       --       --       --        Single-Unit Straight Truck (GVWR
+                                               Unknown) (2010 Only)
+ 71       71       71       71       71        Unknown if Single-Unit or Combination-Unit
+                                               Medium Truck (GVWR range 10,001 to
+                                               26,000 lbs)
+ 72       72       72       72       72        Unknown if Single-Unit or Combination-Unit
+                                               Heavy Truck (GVWR > 26,000 lbs)
+ 73       73       73       73       --        Camper or Motor Home, Unknown Truck
+                                               Type
+ --       --       --       --       73        Camper or Motor Home, Unknown GVWR
+ 78       78       78       78       78        Unknown Medium/Heavy Truck Type
+ 79       79       79       79       79        Unknown Truck Type
+ 80       80       --       --       --        Motorcycle
+ --       --       80       80       80        Two Wheel Motorcycle (excluding motor
+                                               scooters)
+ 81       81       --       --       --        Moped (Motorized Bicycle)
+ --       --       81       81       81        Moped (Since 2022)
+ 82       82       --       --       --        Three-Wheel Motorcycle/Moped- Not All-
+                                               Terrain Vehicle
+ --       --       82       82       82        Three-Wheel Motorcycle (2 Rear Wheels)
+ 83       83       --       --       --        Off-Road Motorcycle (2-Wheel) (Since 1993)
+ --       --       83       83       83        Off-Road Motorcycle
+ --       --       84       84       84        Motor Scooter
+ --       --       85       85       85        Unenclosed Three-Wheel
+                                               Motorcycle/Unenclosed Autocycle (1 Rear
+                                               Wheel)
+ --       --       86       86       86        Enclosed Three-Wheel Motorcycle/Enclosed
+                                               Autocycle (1 Rear Wheel)
+ --       --       87       87       87        Unknown Three-Wheel Motorcycle Type
+ 88       --       --       --       --        Other Motored Cycle Type (Mini-Bikes,
+                                               Motor Scooters) (1991-2007)
+ 88       88       --       --       --        Other Motored Cycle Type (Mini-Bikes,
+                                               Motor Scooters, Pocket Motorcycles, "Pocket
+                                               Bikes") (Since 2008)
+ --       --       88       88       88        Other Motored Cycle Type (Mini-Bikes,
+                                               Pocket Motorcycles, "Pocket Bikes")
+ 89       89       89       89       89        Unknown Motored Cycle Type
+
+
+                                             139
+           Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                  The VEHICLE Data File
+
+
+ 1991-    2010-    2017     2018-    2020-
+ 2009     2016              2019     Later
+ 90       90       90       90       90        ATV (All-Terrain Vehicle; Includes 3 or 4
+                                               Wheels)
+ 91       91       91       91       91        Snowmobile
+ 92       92       92       92       92        Farm Equipment Other Than Trucks
+ 93       93       93       93       93        Construction Equipment Other Than Trucks
+                                               (Includes Graders)
+
+=== P7/NM7 Person Type (lines 11391-11466) ===
+P7/NM7. Person Type
+
+Definition
+This data element describes the role of this person or non-motorist at the time they became
+involved in the crash.
+
+Additional Information
+
+SAS Name
+PER_TYP
+
+Attribute Codes
+ 1975-1981
+ 1               Driver
+ 2               Passenger
+ 3               Non-Motorist: Pedestrian
+ 4               Non-Motorist: Pedalcyclist
+ 5               Non-Motorist: Occupant of Non-Traffic-Unit Vehicle
+ 8               Non-Motorist: Other or Unknown
+ 9               Occupant: Unknown Type
+
+
+ 1982-1993
+ 1               Driver of a Motor Vehicle In-Transport
+ 2               Passenger of a Motor Vehicle In-Transport
+ 3               Occupant of a Motor Vehicle Not In-Transport
+ 4               Occupant of a Non-Motor Vehicle Transport Device (e.g., Horse and Buggy)
+ 5               Non-Occupant Pedestrian
+ 6               Non-Occupant Bicyclist
+ 7               Non-Occupant Other Cyclist
+ 8               Non-Occupant Other or Unknown
+ 9               Unknown Occupant Type in a Motor Vehicle In-Transport
+
+
+ 1994-       2010    2011-     2020-    2022-
+ 2009                2019      2021     Later
+ 1           1       1         1        1         Driver of a Motor Vehicle In-Transport
+ 2           2       2         2        2         Passenger of a Motor Vehicle In-Transport
+ 3           3       3         3        3         Occupant of a Motor Vehicle Not In-
+                                                  Transport
+
+
+                                                298
+             Fatality Analysis Reporting System Analytical User’s Manual, 1975-2024
+Data Element Definitions and Codes                                   The PERSON Data File
+
+
+ 1994-    2010     2011-    2020-    2022-
+ 2009              2019     2021     Later
+ 4        4        4        4        4         Occupant of a Non-Motor Vehicle Transport
+                                               Device
+ 5        5        5        5        5         Pedestrian
+ 6        6        6        6        6         Bicyclist
+ 7        7        7        7        --        Other Cyclist
+ --       --       --       --       7         Other Pedalcyclist
+ 8        --       --       --       --        Other Pedestrian (Includes Persons on
+                                               Personal Conveyances, 1994-2006)
+ 8        8        8        --       --        Person on Personal Conveyances (Since
+                                               2007)
+ --       --       --       --       8         Person on Personal Conveyance
+ 9        9        9        9        9         Unknown Occupant Type in a Motor Vehicle
+                                               In-Transport
+ 10       10       10       10       --        Persons in/on Buildings (Since 2007)
+ --       --       --       --       10        Person In/On a Building
+ --       --       --       11       --        Person on Motorized Personal Conveyance
+ --       --       --       12       --        Person on Non-Motorized Personal
+                                               Conveyance
+ --       --       --       13       --        Person on Personal Conveyance, Unknown if
+                                               Motorized or Non-Motorized
+ 19       19       19       19       19        Unknown Type of Non-Motorist
+ --       88       --       --       --        Not Reported
+ 99       --       --       --       --        Unknown
+
+
+More information on Person Type.
+

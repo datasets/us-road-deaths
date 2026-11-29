@@ -1,0 +1,398 @@
+{
+  "retrieved": "2026-11-29",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "fars": [
+    {
+      "year": 1975,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1975/National/FARS1975NationalCSV.zip",
+      "bytes": 4684790,
+      "lastModified": "Wed, 04 Feb 2026 01:50:37 GMT",
+      "sha256": "a3bce899281a87dc628cd7cc8c43477f2d450a1864f1a69145120a609cb67970"
+    },
+    {
+      "year": 1976,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1976/National/FARS1976NationalCSV.zip",
+      "bytes": 4727505,
+      "lastModified": "Wed, 04 Feb 2026 01:50:38 GMT",
+      "sha256": "13ef599abf741f23a2df5568aea0a5643f8af9ed3a9bea37fbf90bb37edf2b68"
+    },
+    {
+      "year": 1977,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1977/National/FARS1977NationalCSV.zip",
+      "bytes": 5168422,
+      "lastModified": "Wed, 04 Feb 2026 01:50:39 GMT",
+      "sha256": "cc8a4b9841a8d082c9fef0b0ae5e8cb08cb583495d600055de5f11c3dc4d85a0"
+    },
+    {
+      "year": 1978,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1978/National/FARS1978NationalCSV.zip",
+      "bytes": 5549118,
+      "lastModified": "Wed, 04 Feb 2026 01:50:39 GMT",
+      "sha256": "00f70b64dfda5b9d7d4c9bb238d9daa1798bdb8fb04c4fa5c9b6f6a8b54e6b89"
+    },
+    {
+      "year": 1979,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1979/National/FARS1979NationalCSV.zip",
+      "bytes": 5703843,
+      "lastModified": "Wed, 04 Feb 2026 01:50:40 GMT",
+      "sha256": "29343ba286e45fad053d78d29449b62a2beb0926d01e676669dfa1a427009842"
+    },
+    {
+      "year": 1980,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1980/National/FARS1980NationalCSV.zip",
+      "bytes": 5297928,
+      "lastModified": "Wed, 04 Feb 2026 01:50:40 GMT",
+      "sha256": "39f9906b4b317e79e17380d1a0ace6f2901e636c3ee7374246c7553304466c59"
+    },
+    {
+      "year": 1981,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1981/National/FARS1981NationalCSV.zip",
+      "bytes": 5277173,
+      "lastModified": "Wed, 04 Feb 2026 01:50:41 GMT",
+      "sha256": "a2067410ef1707226aae4c52c89b194809ff5971b4ca0808f8382405cfa6d3e5"
+    },
+    {
+      "year": 1982,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1982/National/FARS1982NationalCSV.zip",
+      "bytes": 6349935,
+      "lastModified": "Wed, 04 Feb 2026 01:50:43 GMT",
+      "sha256": "4352379bf6af52f710ba53a5af440eff1d09d079e39499da4e6bcec917e103f3"
+    },
+    {
+      "year": 1983,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1983/National/FARS1983NationalCSV.zip",
+      "bytes": 6216303,
+      "lastModified": "Wed, 04 Feb 2026 01:50:44 GMT",
+      "sha256": "c8ad18fe6351aa5f25c25c70964c4aaaea0e3352d0f0e4ef56ed886045f11532"
+    },
+    {
+      "year": 1984,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1984/National/FARS1984NationalCSV.zip",
+      "bytes": 6510887,
+      "lastModified": "Wed, 04 Feb 2026 01:50:46 GMT",
+      "sha256": "b1ac5f6f64e614e231c87f4ceeaaba9c8ac845a8d75dd91a1f29dad31238c149"
+    },
+    {
+      "year": 1985,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1985/National/FARS1985NationalCSV.zip",
+      "bytes": 6522889,
+      "lastModified": "Wed, 04 Feb 2026 01:50:47 GMT",
+      "sha256": "72d369219717b1a784bc2d98f4b1bd6d6d19e33c48342766d99d7ac5c0f0bf33"
+    },
+    {
+      "year": 1986,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1986/National/FARS1986NationalCSV.zip",
+      "bytes": 6834316,
+      "lastModified": "Wed, 04 Feb 2026 01:50:49 GMT",
+      "sha256": "d8dfb4f7e13d4f1b2e797914630672d7356a3d995261160b9171f99aafca3355"
+    },
+    {
+      "year": 1987,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1987/National/FARS1987NationalCSV.zip",
+      "bytes": 7240276,
+      "lastModified": "Wed, 04 Feb 2026 01:50:50 GMT",
+      "sha256": "ec0fe50ad613c45a3667ceca907cb62a5abad29de310571c09d0e3598b2aa5f3"
+    },
+    {
+      "year": 1988,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1988/National/FARS1988NationalCSV.zip",
+      "bytes": 7365829,
+      "lastModified": "Wed, 04 Feb 2026 01:50:51 GMT",
+      "sha256": "eba5d32af2e42fc74251900092e65f55b192a6eb115dabd2983630106f23568c"
+    },
+    {
+      "year": 1989,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1989/National/FARS1989NationalCSV.zip",
+      "bytes": 7128372,
+      "lastModified": "Wed, 04 Feb 2026 01:50:52 GMT",
+      "sha256": "1cc82582c6c767d9b629f951432d57d189d60e5ec58852e2d66a446ef2f2093f"
+    },
+    {
+      "year": 1990,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1990/National/FARS1990NationalCSV.zip",
+      "bytes": 7002264,
+      "lastModified": "Wed, 04 Feb 2026 01:50:53 GMT",
+      "sha256": "6de62eeb303f4dca1c2c9f3f7e5132b4bd93df7b7e6678f499c8a32cc15c4d2e"
+    },
+    {
+      "year": 1991,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1991/National/FARS1991NationalCSV.zip",
+      "bytes": 6746530,
+      "lastModified": "Wed, 04 Feb 2026 01:50:54 GMT",
+      "sha256": "6be22cf2b3703c8d6fe50d57a77598173d3ff0fff1038ada9d56e6dc227c37f2"
+    },
+    {
+      "year": 1992,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1992/National/FARS1992NationalCSV.zip",
+      "bytes": 6437032,
+      "lastModified": "Wed, 04 Feb 2026 01:50:54 GMT",
+      "sha256": "4f4c5df90618ead0bbb8cc3810d008de2f9db50e481d421d285426bdee8bb13c"
+    },
+    {
+      "year": 1993,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1993/National/FARS1993NationalCSV.zip",
+      "bytes": 6634698,
+      "lastModified": "Wed, 04 Feb 2026 01:50:55 GMT",
+      "sha256": "eec8a1a3cd57464afd9178df22c3f2d23d89e6bddf06c8c5c61c78f8e435c7b2"
+    },
+    {
+      "year": 1994,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1994/National/FARS1994NationalCSV.zip",
+      "bytes": 7051439,
+      "lastModified": "Wed, 04 Feb 2026 01:50:56 GMT",
+      "sha256": "5838143735aeee3bf621c80ce74d4bf892259a9cb9678b40f91711af885f1b1b"
+    },
+    {
+      "year": 1995,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1995/National/FARS1995NationalCSV.zip",
+      "bytes": 7227146,
+      "lastModified": "Wed, 04 Feb 2026 01:50:57 GMT",
+      "sha256": "1cc4559cfef24bbb97eecaeb5efa5bc6e500c158888482fc9da2cef106556f41"
+    },
+    {
+      "year": 1996,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1996/National/FARS1996NationalCSV.zip",
+      "bytes": 7326516,
+      "lastModified": "Wed, 04 Feb 2026 01:50:58 GMT",
+      "sha256": "9a89ff803f8d0f38427e8621db507f8e455e98dc6b3472fd3fbbb1307ae3843e"
+    },
+    {
+      "year": 1997,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1997/National/FARS1997NationalCSV.zip",
+      "bytes": 7316055,
+      "lastModified": "Wed, 04 Feb 2026 01:50:59 GMT",
+      "sha256": "7d68eb7effe7f63155db1554aa52f1610f29278d64ef235b25f680054c03b452"
+    },
+    {
+      "year": 1998,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1998/National/FARS1998NationalCSV.zip",
+      "bytes": 7561402,
+      "lastModified": "Wed, 04 Feb 2026 01:50:59 GMT",
+      "sha256": "605c495dc16fe5fbb9d928dcb5b0c02d11d5ef8688d259befc601c73e17a2d82"
+    },
+    {
+      "year": 1999,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/1999/National/FARS1999NationalCSV.zip",
+      "bytes": 7360150,
+      "lastModified": "Wed, 04 Feb 2026 01:50:59 GMT",
+      "sha256": "879c5966da662ee99a236d6a00b0b2e6657d52ed09a7f87e75fbc90af4499cf1"
+    },
+    {
+      "year": 2000,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2000/National/FARS2000NationalCSV.zip",
+      "bytes": 7543965,
+      "lastModified": "Wed, 04 Feb 2026 01:51:00 GMT",
+      "sha256": "daf5cd5a883118c44a0b197ea706f8381c67e6286a35d644476fa428346d67f3"
+    },
+    {
+      "year": 2001,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2001/National/FARS2001NationalCSV.zip",
+      "bytes": 7874356,
+      "lastModified": "Wed, 04 Feb 2026 01:51:00 GMT",
+      "sha256": "c9941820b5badf68ef70bc84e33d4ab810ac21f705b34ec599b88286d648dd61"
+    },
+    {
+      "year": 2002,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2002/National/FARS2002NationalCSV.zip",
+      "bytes": 8000205,
+      "lastModified": "Wed, 04 Feb 2026 01:51:00 GMT",
+      "sha256": "93ff09c7c36d703b39bd76c1cabe4a2b3afaa56e0d964ce4fdbb25362b388b16"
+    },
+    {
+      "year": 2003,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2003/National/FARS2003NationalCSV.zip",
+      "bytes": 8021667,
+      "lastModified": "Wed, 04 Feb 2026 01:51:01 GMT",
+      "sha256": "8938be605548310a0acc6362feb4a1d7f4a00434e2812bdeae788b9b55be8836"
+    },
+    {
+      "year": 2004,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2004/National/FARS2004NationalCSV.zip",
+      "bytes": 8294672,
+      "lastModified": "Wed, 04 Feb 2026 01:51:01 GMT",
+      "sha256": "04ac171a224b246de273f985827342ea4d3f56caffcaf66d3e0dcc0166f33b5b"
+    },
+    {
+      "year": 2005,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2005/National/FARS2005NationalCSV.zip",
+      "bytes": 8510520,
+      "lastModified": "Wed, 04 Feb 2026 01:51:01 GMT",
+      "sha256": "3eba25e830d0a522faf6a334a43e9eb2c4822e8a54670d92e8fa729b5ecdfb71"
+    },
+    {
+      "year": 2006,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2006/National/FARS2006NationalCSV.zip",
+      "bytes": 14853729,
+      "lastModified": "Wed, 04 Feb 2026 01:51:02 GMT",
+      "sha256": "b11b5347c3a19abbc48ae205da252c14b0e56c21360c22fbd8eeb8bc0f670be3"
+    },
+    {
+      "year": 2007,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2007/National/FARS2007NationalCSV.zip",
+      "bytes": 14659832,
+      "lastModified": "Wed, 04 Feb 2026 01:51:02 GMT",
+      "sha256": "22bdfc00dd6720b01aaa976d60ceb2372c4af62b49860bbc6fd95341585dc020"
+    },
+    {
+      "year": 2008,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2008/National/FARS2008NationalCSV.zip",
+      "bytes": 13306442,
+      "lastModified": "Wed, 04 Feb 2026 01:51:03 GMT",
+      "sha256": "4106f0cd8f5fdaf20e8063263e50b7f5f4373ede1ba3962ae22b4f92e7812fcc"
+    },
+    {
+      "year": 2009,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2009/National/FARS2009NationalCSV.zip",
+      "bytes": 12223408,
+      "lastModified": "Wed, 04 Feb 2026 01:51:03 GMT",
+      "sha256": "eaa349e8107f79856340c65036b3ef665f5aa01faa18b6b429a7953a245a58cf"
+    },
+    {
+      "year": 2010,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2010/National/FARS2010NationalCSV.zip",
+      "bytes": 14184978,
+      "lastModified": "Wed, 04 Feb 2026 01:51:04 GMT",
+      "sha256": "4f86c198d48c4cc26e836b63fa9029b74980a5a436d85c5e26474ff51c613312"
+    },
+    {
+      "year": 2011,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2011/National/FARS2011NationalCSV.zip",
+      "bytes": 14616200,
+      "lastModified": "Wed, 04 Feb 2026 01:51:05 GMT",
+      "sha256": "7c73e6e20e1ff3f174362688a7255ead541f315066c85c0bea6d4549d5d0befb"
+    },
+    {
+      "year": 2012,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2012/National/FARS2012NationalCSV.zip",
+      "bytes": 15674962,
+      "lastModified": "Wed, 04 Feb 2026 01:51:05 GMT",
+      "sha256": "ff6f575de1a6157b1911188e1346f899f000860e4449b64fa3e81d44da11a702"
+    },
+    {
+      "year": 2013,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2013/National/FARS2013NationalCSV.zip",
+      "bytes": 16563919,
+      "lastModified": "Wed, 04 Feb 2026 01:51:06 GMT",
+      "sha256": "9c34182ff203b2dfc09afd1c8a54133ddac000ec16eee70cd7b810aa5e998b65"
+    },
+    {
+      "year": 2014,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2014/National/FARS2014NationalCSV.zip",
+      "bytes": 16699420,
+      "lastModified": "Wed, 04 Feb 2026 01:51:07 GMT",
+      "sha256": "9789f29ee8d23b1d3a1f474d54f76fee51a9238fd90e19c71beb82636b472380"
+    },
+    {
+      "year": 2015,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2015/National/FARS2015NationalCSV.zip",
+      "bytes": 29908134,
+      "lastModified": "Wed, 04 Feb 2026 01:51:07 GMT",
+      "sha256": "45f3aa0f03723c4d74c5f4b084530dd458c50354bcc5f9a8d165d36e24b12209"
+    },
+    {
+      "year": 2016,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2016/National/FARS2016NationalCSV.zip",
+      "bytes": 26804304,
+      "lastModified": "Wed, 04 Feb 2026 01:51:08 GMT",
+      "sha256": "44a452a25cb064bf680d4851ff3ad63d7e2d13704a58a1b287b4e02a7cebff0f"
+    },
+    {
+      "year": 2017,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2017/National/FARS2017NationalCSV.zip",
+      "bytes": 26826649,
+      "lastModified": "Wed, 04 Feb 2026 01:51:10 GMT",
+      "sha256": "1a886757b7bf611c883cc9039e0f3cf1915142dcb0e31fcbaa14c96aab2385c4"
+    },
+    {
+      "year": 2018,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2018/National/FARS2018NationalCSV.zip",
+      "bytes": 26874597,
+      "lastModified": "Wed, 04 Feb 2026 01:51:10 GMT",
+      "sha256": "bd0c5473e3f0eaf44c3236000225e5ca90070884684d1b69036062b2ddbdaf2e"
+    },
+    {
+      "year": 2019,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2019/National/FARS2019NationalCSV.zip",
+      "bytes": 26974033,
+      "lastModified": "Wed, 04 Feb 2026 01:51:11 GMT",
+      "sha256": "0974abb92cfb04fa022631a838a3f46555025f2b011ee78ecad15bcf86c60f31"
+    },
+    {
+      "year": 2020,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2020/National/FARS2020NationalCSV.zip",
+      "bytes": 31016385,
+      "lastModified": "Wed, 04 Feb 2026 01:51:12 GMT",
+      "sha256": "b2806902b3da9b45c632499f82e1c74fd108238ae7f67e108ebf40360ee4c9c3"
+    },
+    {
+      "year": 2021,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2021/National/FARS2021NationalCSV.zip",
+      "bytes": 35190858,
+      "lastModified": "Wed, 24 Jun 2026 21:45:34 GMT",
+      "sha256": "743c19a13884614430d295289e655c5ad32b0a025a11e5b2149dfb57acae389b"
+    },
+    {
+      "year": 2022,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2022/National/FARS2022NationalCSV.zip",
+      "bytes": 34689724,
+      "lastModified": "Wed, 01 Apr 2026 19:46:52 GMT",
+      "sha256": "989448d7a2f3964264c96a3cdb220f6c413c782a33eb759781f520c5acb5f744"
+    },
+    {
+      "year": 2023,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2023/National/FARS2023NationalCSV.zip",
+      "bytes": 34174899,
+      "lastModified": "Wed, 01 Apr 2026 19:46:54 GMT",
+      "sha256": "edde841eb493e55751961b36bac2d1ce8750f601cb8e6e183a525723bb62bab0"
+    },
+    {
+      "year": 2024,
+      "url": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2024/National/FARS2024NationalCSV.zip",
+      "bytes": 32672161,
+      "lastModified": "Wed, 01 Apr 2026 19:46:56 GMT",
+      "sha256": "5112727a8c0dc91ffee27ca05bddb073934f2d192ce4fae997da767dccdbe04f"
+    }
+  ],
+  "documents": [
+    {
+      "name": "nhtsa-tsf-2023-annual-report-dot-hs-813738.pdf",
+      "url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813738",
+      "use": "Traffic Safety Facts 2023 (Aug 2025), Table 2: population and VMT 1966-2023",
+      "bytes": 4858528,
+      "lastModified": null,
+      "sha256": "5c394a10f614b0314b7f9b92c53f4f081dad0086bb933cfdebe22118a102d5a7"
+    },
+    {
+      "name": "nhtsa-overview-2024-dot-hs-813791.pdf",
+      "url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813791",
+      "use": "Overview of Motor Vehicle Traffic Crashes in 2024 (Apr 2026): 2024 VMT, file versions (1975-2023 Final, 2024 ARF)",
+      "bytes": 1821706,
+      "lastModified": null,
+      "sha256": "341caa7b4a6cdb9d2dad6c9422a5c6c51d1302aef8a87cd22a8d4475a9a03e8e"
+    },
+    {
+      "name": "nhtsa-fars-encyclopedia-trends.html",
+      "url": "https://www-fars.nhtsa.dot.gov/Main/index.aspx",
+      "use": "FARS Encyclopedia national trends 1994-2024: deaths by person type, VMT, resident population",
+      "bytes": 468418,
+      "lastModified": null,
+      "sha256": "2c8ffd404cea71752a2b3512928409ec5f6a4725f399edc44c412c899351634e"
+    },
+    {
+      "name": "dot-data-portal-fars-metadata.json",
+      "url": "https://data.transportation.gov/api/views/mzrg-xkip.json",
+      "use": "US DOT open data portal catalogue record for FARS (publisher NHTSA, access level and rights: public)",
+      "bytes": 15750,
+      "lastModified": null,
+      "sha256": "9642c03805418aa333c8e8dab72e0e0d0306038f614b0f4a235eed79a7c5ef4d"
+    },
+    {
+      "name": null,
+      "url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813794",
+      "use": "FARS Analytical User's Manual, 1975-2024 (Apr 2026, DOT HS 813 794): PER_TYP and BODY_TYP codes; excerpt in fars-manual-excerpts.txt",
+      "bytes": 9477370,
+      "lastModified": null,
+      "sha256": "210bc33d0572147bf695a39d5261e75158d88b269221e18e460b23d0504cc574"
+    }
+  ]
+}

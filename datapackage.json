@@ -1,0 +1,138 @@
+{
+  "name": "us-road-deaths",
+  "title": "US Road Deaths by Year, State and Road User, 1975-2024",
+  "description": "People killed in motor vehicle traffic crashes in the United States (50 states and DC), 1975 to 2024, counted from the National Highway Traffic Safety Administration's Fatality Analysis Reporting System (FARS): national totals with deaths per 100 million vehicle miles travelled and per 100,000 people, national deaths by road user (driver, passenger, occupant of unknown role, motorcyclist, pedestrian, pedalcyclist, other or unknown), and deaths by year, state and road user. A death counts if it happened within 30 days of a crash on a public road. 1975-2023 come from FARS final files; 2024 from the FARS Annual Report File, which NHTSA will replace with a final file. NHTSA early estimates are not included. Source: NHTSA FARS national CSV files and NHTSA publications.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: work of the US federal government (17 U.S.C. 105), compiled by the National Highway Traffic Safety Administration. The US DOT open data catalogue record for FARS gives its rights as \"public\".",
+      "path": "https://data.transportation.gov/api/views/mzrg-xkip"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NHTSA, Fatality Analysis Reporting System (FARS), national CSV files 1975-2024 (1975-2023 Final, 2024 Annual Report File)",
+      "path": "https://static.nhtsa.gov/nhtsa/downloads/FARS/2024/National/FARS2024NationalCSV.zip"
+    },
+    {
+      "title": "NHTSA, Traffic Safety Facts 2023: A Compilation of Motor Vehicle Traffic Crash Data, DOT HS 813 738, Table 2 (population and vehicle miles travelled, 1975-2023)",
+      "path": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813738"
+    },
+    {
+      "title": "NHTSA, Overview of Motor Vehicle Traffic Crashes in 2024, DOT HS 813 791 (2024 vehicle miles travelled; file versions)",
+      "path": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813791"
+    },
+    {
+      "title": "NHTSA, FARS Encyclopedia, national statistics 1994-2024 (resident population 2020-2024; cross-checks)",
+      "path": "https://www-fars.nhtsa.dot.gov/Main/index.aspx"
+    },
+    {
+      "title": "NHTSA, Fatality Analysis Reporting System Analytical User's Manual, 1975-2024, DOT HS 813 794 (person type and body type codes)",
+      "path": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813794"
+    }
+  ],
+  "upkeep": { "mode": "frozen", "snapshot": "2026-11-29" },
+  "resources": [
+    {
+      "path": "data/road-deaths-by-year.csv",
+      "name": "road-deaths-by-year",
+      "title": "US road deaths per year, with rates per vehicle mile and per person, 1975-2024",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Crash year." },
+          { "name": "file_status", "type": "string", "description": "FARS file the year comes from: final (1975-2023) or annual_report_file (2024; NHTSA replaces it with a final file about a year later, which can add deaths).", "constraints": { "enum": ["final", "annual_report_file"] } },
+          { "name": "deaths", "type": "integer", "description": "People killed in motor vehicle traffic crashes in the 50 states and DC: FARS person records with fatal injury (death within 30 days of the crash)." },
+          { "name": "vmt_millions", "type": "integer", "description": "Vehicle miles travelled, millions (FHWA figures as published by NHTSA): Traffic Safety Facts 2023 Table 2 for 1975-2023, NHTSA's 2024 overview (Table 1) for 2024." },
+          { "name": "population", "type": "integer", "description": "US resident population (Census Bureau estimates as published by NHTSA): Traffic Safety Facts 2023 Table 2 for 1975-2019; FARS Encyclopedia, in thousands (here multiplied by 1,000), for 2020-2024, which uses newer Census estimates." },
+          { "name": "deaths_per_100m_vmt", "type": "number", "description": "deaths / vmt_millions x 100, rounded to 2 decimals. Matches NHTSA's published rate for every year (FARS Encyclopedia for 1994-2024, Traffic Safety Facts 2023 for 1975-1993)." },
+          { "name": "deaths_per_100k_population", "type": "number", "description": "deaths / population x 100,000, rounded to 2 decimals. Matches NHTSA's published rate for every year (FARS Encyclopedia for 1994-2024, Traffic Safety Facts 2023 for 1975-1993)." },
+          { "name": "denominator_source", "type": "string", "description": "Which NHTSA publication the VMT and population come from." }
+        ],
+        "primaryKey": ["year"]
+      }
+    },
+    {
+      "path": "data/road-deaths-by-person-type.csv",
+      "name": "road-deaths-by-person-type",
+      "title": "US road deaths per year by road user, 1975-2024",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Crash year. 2024 is from the FARS Annual Report File; earlier years from final files." },
+          { "name": "person_type", "type": "string", "description": "Road user: driver and passenger (of a motor vehicle in transport other than a motorcycle), occupant_role_unknown (occupant of a motor vehicle in transport, not a motorcycle, not known to be driver or passenger), motorcyclist (driver, passenger or occupant of unknown role of a motorcycle, moped or other motored cycle), pedestrian, pedalcyclist (bicyclist or other cyclist), other_or_unknown (all other people: occupants of parked vehicles, of non-motor transport devices such as horse-drawn carts, people on personal conveyances, in buildings, or of unknown type). See README for the FARS codes.", "constraints": { "enum": ["driver", "passenger", "occupant_role_unknown", "motorcyclist", "pedestrian", "pedalcyclist", "other_or_unknown"] } },
+          { "name": "deaths", "type": "integer", "description": "People of this type killed (death within 30 days of the crash)." },
+          { "name": "share_pct", "type": "number", "description": "deaths as a percentage of all road deaths that year, rounded to 1 decimal." }
+        ],
+        "primaryKey": ["year", "person_type"]
+      }
+    },
+    {
+      "path": "data/road-deaths-by-state-person-type.csv",
+      "name": "road-deaths-by-state-person-type",
+      "title": "US road deaths per year by state and road user, 1975-2024",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Crash year. 2024 is from the FARS Annual Report File; earlier years from final files." },
+          { "name": "state_fips", "type": "string", "description": "Two-digit FIPS code of the state where the crash happened." },
+          { "name": "state", "type": "string", "description": "State name (50 states and the District of Columbia)." },
+          { "name": "person_type", "type": "string", "description": "Road user, as in road-deaths-by-person-type.", "constraints": { "enum": ["driver", "passenger", "occupant_role_unknown", "motorcyclist", "pedestrian", "pedalcyclist", "other_or_unknown"] } },
+          { "name": "deaths", "type": "integer", "description": "People of this type killed in crashes in this state (death within 30 days of the crash). Zero rows are included." }
+        ],
+        "primaryKey": ["year", "state_fips", "person_type"]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "deaths-by-road-user-chart",
+      "title": "US road deaths by road user, 1975-2024",
+      "resources": ["road-deaths-by-person-type"],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "mark": { "type": "area" },
+        "encoding": {
+          "x": { "field": "year", "type": "ordinal", "axis": { "title": null, "labelAngle": 0, "values": [1975, 1985, 1995, 2005, 2015, 2024] } },
+          "y": { "field": "deaths", "type": "quantitative", "stack": "zero", "axis": { "title": "People killed" } },
+          "color": { "field": "person_type", "type": "nominal", "title": null, "sort": ["driver", "passenger", "occupant_role_unknown", "motorcyclist", "pedestrian", "pedalcyclist", "other_or_unknown"] },
+          "order": { "field": "person_type", "type": "nominal" },
+          "tooltip": [
+            { "field": "year", "type": "ordinal" },
+            { "field": "person_type", "type": "nominal" },
+            { "field": "deaths", "type": "quantitative", "format": "," },
+            { "field": "share_pct", "type": "quantitative", "title": "share %" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "death-rate-chart",
+      "title": "US road deaths per 100 million vehicle miles travelled, 1975-2024",
+      "resources": ["road-deaths-by-year"],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 300,
+        "mark": { "type": "line", "point": true },
+        "encoding": {
+          "x": { "field": "year", "type": "ordinal", "axis": { "title": null, "labelAngle": 0, "values": [1975, 1985, 1995, 2005, 2015, 2024] } },
+          "y": { "field": "deaths_per_100m_vmt", "type": "quantitative", "axis": { "title": "Deaths per 100 million vehicle miles" } },
+          "tooltip": [
+            { "field": "year", "type": "ordinal" },
+            { "field": "deaths", "type": "quantitative", "format": "," },
+            { "field": "deaths_per_100m_vmt", "type": "quantitative" },
+            { "field": "deaths_per_100k_population", "type": "quantitative" },
+            { "field": "file_status", "type": "nominal" }
+          ]
+        }
+      }
+    }
+  ]
+}
