@@ -1,7 +1,7 @@
 {
   "name": "us-road-deaths",
-  "title": "US Road Deaths by Year, State and Road User, 1975-2024",
-  "description": "People killed in motor vehicle traffic crashes in the United States (50 states and DC), 1975 to 2024, counted from the National Highway Traffic Safety Administration's Fatality Analysis Reporting System (FARS): national totals with deaths per 100 million vehicle miles travelled and per 100,000 people, national deaths by road user (driver, passenger, occupant of unknown role, motorcyclist, pedestrian, pedalcyclist, other or unknown), and deaths by year, state and road user. A death counts if it happened within 30 days of a crash on a public road. 1975-2023 come from FARS final files; 2024 from the FARS Annual Report File, which NHTSA will replace with a final file. NHTSA early estimates are not included. Source: NHTSA FARS national CSV files and NHTSA publications.",
+  "title": "US Road Deaths by Year, State and Road User, 1975–2024",
+  "description": "NHTSA FARS road deaths by year, state and road user, with national population and distance-based fatality rates. Covers 1975–2024; 2024 is an Annual Report File subject to revision. Counts deaths within 30 days of a crash on a public road.",
   "status": "structured",
   "licenses": [
     {

@@ -1,3 +1,7 @@
+NHTSA FARS road deaths by year, state and road user, with national population and distance-based fatality rates. Covers 1975–2024; 2024 is an Annual Report File subject to revision. Counts deaths within 30 days of a crash on a public road.
+
+## Coverage and sources
+
 How many people die on US roads, year by year from 1975 to 2024, and who they are: drivers, passengers, motorcyclists, pedestrians, cyclists. Counted from the National Highway Traffic Safety Administration's (NHTSA) Fatality Analysis Reporting System (FARS), the census of fatal crashes on US public roads, for the 50 states and DC, with deaths per 100 million vehicle miles travelled and per 100,000 people. In 2024, 39,254 people were killed, 1.19 per 100 million vehicle miles; in 1975 it was 44,525 and 3.35. The most deaths in a year were 51,093 in 1979, the fewest 32,479 in 2011. 2024 figures are from NHTSA's Annual Report File and are subject to revision in the final file.
 
 ## What stands out
