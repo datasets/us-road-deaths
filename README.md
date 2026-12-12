@@ -1,4 +1,4 @@
-NHTSA FARS road deaths by year, state and road user, with national population and distance-based fatality rates. Covers 1975–2024; 2024 is an Annual Report File subject to revision. Counts deaths within 30 days of a crash on a public road.
+Nearly 40,000 people died on US roads in 2024, a fifth more than in 2011, and pedestrian deaths have risen by almost three-quarters since 2009. Road deaths every year since 1975 by state and road user, with death rates per mile driven and per person, from the National Highway Traffic Safety Administration.
 
 ## Coverage and sources
 

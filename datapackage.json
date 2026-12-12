@@ -1,7 +1,7 @@
 {
   "name": "us-road-deaths",
-  "title": "US Road Deaths by Year, State and Road User, 1975–2024",
-  "description": "NHTSA FARS road deaths by year, state and road user, with national population and distance-based fatality rates. Covers 1975–2024; 2024 is an Annual Report File subject to revision. Counts deaths within 30 days of a crash on a public road.",
+  "title": "US Road Deaths by Year, State and Road User",
+  "description": "Nearly 40,000 people died on US roads in 2024, a fifth more than in 2011, and pedestrian deaths have risen by almost three-quarters since 2009. Road deaths every year since 1975 by state and road user, with death rates per mile driven and per person, from the National Highway Traffic Safety Administration.",
   "status": "structured",
   "licenses": [
     {
@@ -90,49 +90,175 @@
   ],
   "views": [
     {
-      "name": "deaths-by-road-user-chart",
-      "title": "US road deaths by road user, 1975-2024; 2024: Annual Report File, subject to revision",
-      "resources": ["road-deaths-by-person-type"],
-      "specType": "vega-lite",
-      "spec": {
-        "width": "container",
-        "height": 340,
-        "mark": { "type": "area" },
-        "encoding": {
-          "x": { "field": "year", "type": "ordinal", "axis": { "title": null, "labelAngle": 0, "values": [1975, 1985, 1995, 2005, 2015, 2024] } },
-          "y": { "field": "deaths", "type": "quantitative", "stack": "zero", "axis": { "title": "People killed" } },
-          "color": { "field": "person_type", "type": "nominal", "title": null, "sort": ["driver", "passenger", "occupant_role_unknown", "motorcyclist", "pedestrian", "pedalcyclist", "other_or_unknown"] },
-          "order": { "field": "person_type", "type": "nominal" },
-          "tooltip": [
-            { "field": "year", "type": "ordinal" },
-            { "field": "person_type", "type": "nominal" },
-            { "field": "deaths", "type": "quantitative", "format": "," },
-            { "field": "share_pct", "type": "quantitative", "title": "share %" }
-          ]
-        }
-      }
-    },
-    {
       "name": "death-rate-chart",
-      "title": "US road deaths per 100 million vehicle miles travelled, 1975-2024; 2024: Annual Report File, subject to revision",
-      "resources": ["road-deaths-by-year"],
+      "title": "Per mile driven, US roads are about a third as deadly as in 1975",
+      "resources": [
+        "road-deaths-by-year"
+      ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
         "height": 300,
-        "mark": { "type": "line", "point": true },
+        "mark": {
+          "type": "line",
+          "color": "#111827"
+        },
         "encoding": {
-          "x": { "field": "year", "type": "ordinal", "axis": { "title": null, "labelAngle": 0, "values": [1975, 1985, 1995, 2005, 2015, 2024] } },
-          "y": { "field": "deaths_per_100m_vmt", "type": "quantitative", "axis": { "title": "Deaths per 100 million vehicle miles" } },
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "axis": {
+              "title": null,
+              "format": "d"
+            },
+            "scale": {
+              "domain": [
+                1975,
+                2024
+              ],
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "deaths_per_100m_vmt",
+            "type": "quantitative",
+            "axis": {
+              "title": "Deaths per 100 million vehicle miles"
+            },
+            "scale": {
+              "zero": true
+            }
+          },
           "tooltip": [
-            { "field": "year", "type": "ordinal" },
-            { "field": "deaths", "type": "quantitative", "format": "," },
-            { "field": "deaths_per_100m_vmt", "type": "quantitative" },
-            { "field": "deaths_per_100k_population", "type": "quantitative" },
-            { "field": "file_status", "type": "nominal" }
+            {
+              "field": "year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "deaths",
+              "type": "quantitative",
+              "format": ",",
+              "title": "Deaths"
+            },
+            {
+              "field": "deaths_per_100m_vmt",
+              "type": "quantitative",
+              "format": ".2f",
+              "title": "Per 100 million miles"
+            },
+            {
+              "field": "deaths_per_100k_population",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Per 100,000 people"
+            }
           ]
         }
-      }
+      },
+      "description": "Road deaths per 100 million vehicle miles travelled. 2024 figures are subject to revision."
+    },
+    {
+      "name": "deaths-by-road-user-chart",
+      "title": "Pedestrian deaths on US roads have risen by almost three-quarters since 2009",
+      "resources": [
+        "road-deaths-by-person-type"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "mark": {
+          "type": "area"
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "axis": {
+              "title": null,
+              "format": "d"
+            },
+            "scale": {
+              "domain": [
+                1975,
+                2024
+              ],
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "deaths",
+            "type": "quantitative",
+            "stack": "zero",
+            "axis": {
+              "title": "People killed"
+            }
+          },
+          "color": {
+            "field": "Road user",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Drivers and passengers",
+              "Motorcyclists",
+              "Pedestrians",
+              "Cyclists",
+              "Other or unknown"
+            ],
+            "legend": {
+              "orient": "top"
+            }
+          },
+          "order": {
+            "field": "order",
+            "type": "quantitative"
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "Road user",
+              "type": "nominal"
+            },
+            {
+              "field": "deaths",
+              "type": "quantitative",
+              "format": ",",
+              "title": "Deaths"
+            }
+          ]
+        },
+        "transform": [
+          {
+            "calculate": "{\"driver\": \"Drivers and passengers\", \"passenger\": \"Drivers and passengers\", \"occupant_role_unknown\": \"Drivers and passengers\", \"motorcyclist\": \"Motorcyclists\", \"pedestrian\": \"Pedestrians\", \"pedalcyclist\": \"Cyclists\", \"other_or_unknown\": \"Other or unknown\"}[datum.person_type]",
+            "as": "Road user"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "deaths",
+                "as": "deaths"
+              }
+            ],
+            "groupby": [
+              "year",
+              "Road user"
+            ]
+          },
+          {
+            "calculate": "indexof([\"Drivers and passengers\", \"Motorcyclists\", \"Pedestrians\", \"Cyclists\", \"Other or unknown\"], datum['Road user'])",
+            "as": "order"
+          }
+        ]
+      },
+      "description": "People killed on US roads each year by road user. 2024 figures are subject to revision."
     }
   ]
 }
