@@ -1,7 +1,7 @@
 {
   "name": "us-road-deaths",
   "title": "US Road Deaths by Year, State and Road User",
-  "description": "Nearly 40,000 people died on US roads in 2024, a fifth more than in 2011, and pedestrian deaths have risen by almost three-quarters since 2009. Road deaths every year since 1975 by state and road user, with death rates per mile driven and per person, from the National Highway Traffic Safety Administration.",
+  "description": "Nearly 40,000 people died on US roads in 2024, a fifth more than in 2011, and pedestrian deaths were almost three-quarters higher than in 2009, though down from a peak in 2022. Road deaths every year since 1975 by state and road user, with death rates per mile driven and per person, from the National Highway Traffic Safety Administration.",
   "status": "structured",
   "licenses": [
     {
@@ -161,7 +161,7 @@
     },
     {
       "name": "deaths-by-road-user-chart",
-      "title": "Pedestrian deaths on US roads have risen by almost three-quarters since 2009",
+      "title": "US pedestrian deaths rose by more than four-fifths from 2009 to 2022, then fell in 2023 and 2024",
       "resources": [
         "road-deaths-by-person-type"
       ],
