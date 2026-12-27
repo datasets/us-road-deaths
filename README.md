@@ -1,4 +1,4 @@
-About 39,000 people died on US roads in 2024, a fifth more than in 2011, the lowest year, but down from 43,000 in 2021. Per mile driven the rate was 8% higher than in 2011. Pedestrian deaths were almost three-quarters higher than in 2009, though down from a peak in 2022. Road deaths every year since 1975 by state and road user, with death rates per mile driven and per person, from the National Highway Traffic Safety Administration.
+About 39,000 people died on US roads in 2024, a fifth more than in 2011, the lowest year, but down from 43,000 in 2021. Per mile driven the rate was 8% higher than in 2011. Pedestrian deaths were almost three-quarters higher than in 2009, though down from 2022, when they were the highest since 1981. Road deaths every year since 1975 by state and road user, with death rates per mile driven and per person, from the National Highway Traffic Safety Administration.
 
 ## Coverage and sources
 
@@ -6,7 +6,7 @@ How many people die on US roads, year by year from 1975 to 2024, and who they ar
 
 ## What stands out
 
-In 2024, 7,080 pedestrians were killed on US roads, 72% more than the 4,109 killed in 2009, the fewest in any year since 1975, but down from a peak of 7,593 in 2022. Pedestrians were 18.0% of all road deaths in 2024, up from 12.1% in 2009 and the highest share in the 1975-2024 data. Over the same years deaths of everyone else on the road rose 8%, from 29,774 to 32,174. 2024 figures are from NHTSA's Annual Report File and are subject to revision in the final file.
+In 2024, 7,080 pedestrians were killed on US roads, 72% more than the 4,109 killed in 2009, the fewest in any year since 1975, but down from 7,593 in 2022, the most since 1981. Pedestrians were 18.0% of all road deaths in 2024, up from 12.1% in 2009 and the highest share in the 1975-2024 data. Over the same years deaths of everyone else on the road rose 8%, from 29,774 to 32,174. 2024 figures are from NHTSA's Annual Report File and are subject to revision in the final file.
 
 ## Data
 
